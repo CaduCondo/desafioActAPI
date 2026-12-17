@@ -2,6 +2,21 @@
 
 Este repositório apresenta uma solução robusta para o desafio técnico de automação, integrando testes de serviços (API) utilizando o ecossistema **Robot Framework**.
 
+<!-- vitrine -->
+> 🔗 **[Ver o relatório da última execução](https://caducondo.github.io/desafioActAPI/report.html)**: gerado e publicado pelo GitHub Actions a cada push.
+
+<p align="center"><img src="docs/img/relatorio.jpg" width="720" alt="Relatório do Robot Framework com todos os testes aprovados"></p>
+
+```mermaid
+flowchart LR
+  A[Push no GitHub] --> B[GitHub Actions]
+  B --> C[Robot Framework<br>RequestsLibrary]
+  C --> D[Dog API]
+  C --> E[Relatório HTML]
+  E --> F[GitHub Pages]
+```
+<!-- /vitrine -->
+
 ---
 
 ## 🛠️ Configuração e Requisitos
